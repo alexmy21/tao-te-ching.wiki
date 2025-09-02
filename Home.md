@@ -33,34 +33,34 @@ Explore the framework through the following pages:
 
 ### **1. Theoretical Foundations**
 
-* **[[HLLSet Category]]:** The category-theoretic formalization of HLLSets as objects and probabilistic relations as morphisms.
-* **[[Sub-Worlds as Sheaves]]:** Modeling contextual domains as sheaves over HLLSets, with gluing conditions for consistency.
-* **[[Cortex as a Recursive Abstraction]]:** How the Cortex is built from Entanglement Graphs and exhibits a sheaf-like structure.
-* **[[The Kinematic Model]]:** The core thesis: intelligence as the optimization of morphisms between states.
+* **[[[HLLSet Category](https://github.com/alexmy21/tao-te-ching/wiki/1.-HLLSet-Category)]]:** The category-theoretic formalization of HLLSets as objects and probabilistic relations as morphisms.
+* **[[S[ub-Worlds as Sheaves](https://github.com/alexmy21/tao-te-ching/wiki/3.-Sub-Worlds-as-Sheaves-over-HLLSets)]]:** Modeling contextual domains as sheaves over HLLSets, with gluing conditions for consistency.
+* **[[[Cortex as a Recursive Abstraction](https://github.com/alexmy21/tao-te-ching/wiki/4.-Cortex-as-a-Recursive-Abstraction-of-HLLSets)]]:** How the Cortex is built from Entanglement Graphs and exhibits a sheaf-like structure.
+* **[[[The Kinematic Model](https://github.com/alexmy21/tao-te-ching/wiki/7.-SGS-Kinematics)]]:** The core thesis: intelligence as the optimization of morphisms between states.
 
 ### **2. Hardware Architecture & Implementation**
 
-* **[[SGS.ai on Chip - Technical Proposal]]:** The original proposal detailing the static-dynamic brain structure, perceptrons, and quantum-inspired properties.
-* **[[FPGA Cortex Category (FCort)]]:** Implementing the abstract Cortex model in hardware with Merkle trees for verification.
+* **[[[SGS.ai on Chip - Technical Proposal](https://github.com/alexmy21/SGS.qi/wiki/6.-Technical-Proposal)]]:** The original proposal detailing the static-dynamic brain structure, perceptrons, and quantum-inspired properties.
+* **[[[FPGA Cortex Category (FCort)](https://github.com/alexmy21/SGS.qi/wiki/4.-Cortex-as-a-Recursive-Abstraction-of-HLLSets)]]:** Implementing the abstract Cortex model in hardware with Merkle trees for verification.
 * **[[Verilog Implementation Notes]]:** Code snippets and modules for key components (HLL cells, network fabric).
 
 ### **3. Mathematical Deep Dives**
 
-* **[[Bell State Similarity (BSS)]]:** A quantum-inspired metric for HLLSet entanglement.
-* **[[Szymkiewicz–Simpson Coefficient]]:** An asymmetric alternative to Jaccard for directional relationships.
-* **[[The Universal HLLSet (⊤)]]:** Examining the concept of a "universal set" within the HLL framework and its quantum interpretation.
+* **[[[Bell State Similarity (BSS)](https://github.com/alexmy21/SGS.qi/wiki/1.-HLLSet-Category)]]:** A quantum-inspired metric for HLLSet entanglement.
+* **Szymkiewicz–Simpson Coefficient:** An asymmetric alternative to Jaccard for directional relationships.
+* **[[[The Universal HLLSet (⊤)](https://github.com/alexmy21/SGS.qi/wiki/2.-Universality-in-HLLSets)]]:** Examining the concept of a "universal set" within the HLL framework and its quantum interpretation.
 
 ### **4. Applications & Future Work**
 
-* **[[Semantic Drift Correction]]:** Using sheaf cohomology to detect and correct model inconsistency.
-* **[[Quantum Hybridization]]:** Pathways to integrating quantum co-processors and algorithms.
-* **[[Open Problems]]:** A list of unsolved challenges and research directions.
+* **Semantic Drift Correction:** Using sheaf cohomology to detect and correct model inconsistency.
+* **Quantum Hybridization:** Pathways to integrating quantum co-processors and algorithms.
+* **Open Problems:** A list of unsolved challenges and research directions.
 
 ## **Getting Started**
 
-**For Theorists & Mathematicians:** Begin with **[[HLLSet Category]]** and **[[Sub-Worlds as Sheaves]]**.
-**For Engineers & Hardware Developers:** Start with the **[[SGS.ai on Chip - Technical Proposal]]** and then explore **[[FPGA Cortex Category (FCort)]]**.
-**For the Curious Generalist:** Read the **[[The Kinematic Model]]** for a high-level overview of the core idea.
+**For Theorists & Mathematicians:** Begin with **HLLSet Category** and **Sub-Worlds as Sheaves**.
+**For Engineers & Hardware Developers:** Start with the **SGS.ai on Chip - Technical Proposal** and then explore **FPGA Cortex Category (FCort)**.
+**For the Curious Generalist:** Read the **The Kinematic Model** for a high-level overview of the core idea.
 
 ## **Project Status**
 
@@ -68,7 +68,7 @@ This project is in the **active research and prototyping phase**. The theoretica
 
 ## **Authors & References**
 
-* **Lead Researcher:** Alex Mylnikov, Lisa Park Inc.
+* **Lead Researcher:** Alex Mylnikov, Alex Ledvin Lisa Park Inc.
 * **AI Research Partner:** DeepSeek AI
 * This project builds upon the work of Flajolet (HyperLogLog) and von Neumann (Self-Reproducing Automata), integrating them into a novel synthesis for AI.
 
