@@ -42,7 +42,7 @@ Explore the framework through the following pages:
 
 * **[[[SGS.ai on Chip - Technical Proposal](https://github.com/alexmy21/SGS.qi/wiki/6.-Technical-Proposal)]]:** The original proposal detailing the static-dynamic brain structure, perceptrons, and quantum-inspired properties.
 * **[[[FPGA Cortex Category (FCort)](https://github.com/alexmy21/SGS.qi/wiki/4.-Cortex-as-a-Recursive-Abstraction-of-HLLSets)]]:** Implementing the abstract Cortex model in hardware with Merkle trees for verification.
-* **[[Verilog Implementation Notes]]:** Code snippets and modules for key components (HLL cells, network fabric).
+* **Verilog Implementation Notes (TBD):** Code snippets and modules for key components (HLL cells, network fabric).
 
 ### **3. Mathematical Deep Dives**
 
