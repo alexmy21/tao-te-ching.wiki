@@ -3,6 +3,8 @@
 
 Welcome to the official wiki for the SGS.ai (Self-Generative Systems) project. This repository contains the theoretical foundations, technical specifications, and ongoing research for a novel architecture designed to bridge classical AI, quantum inspiration, and category-theoretic formalization.
 
+The name "Tao te Ching" for this repository is intentional, as the core concept of SGS.ai is profoundly linked to the concept of Dao. Further discussion on this connection can be found on pages 5 and 6.
+
 ## **Overview: A New Paradigm**
 
 SGS.ai moves beyond traditional neural networks by modeling intelligence not as a static pattern recognizer, but as a **dynamic, self-generative system that understands the relationships and transitions between states**. It is an architecture for machines that learn the **"physics of their world."**
