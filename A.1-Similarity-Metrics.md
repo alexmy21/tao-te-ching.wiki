@@ -219,8 +219,8 @@ def SSC(A, B):
    SSC/Jaccard become *derived properties* rather than primitives
 
 2. **Categorical Completeness**  
-   - τ governs morphism existence via `BSS_τ`  
-   - ρ governs disjointness via `BSS_ρ`  
+   - τ governs morphism existence via $BSS_τ$  
+   - ρ governs disjointness via $BSS_ρ$  
    - Neutral zone emerges naturally from (ρ, τ) interval
 
 3. **Hardware Optimization**  
