@@ -56,7 +56,7 @@ f: A → B exists iff:
 \text{BSS}_\tau(A \to C) \geq \frac{\text{BSS}_\tau(A \to B) \cdot \text{BSS}_\tau(B \to C)}{\max(\tau_A, \tau_B, \tau_C)}
 ```
 
-## 4. Practical Applications in Your Framework
+## 4. Practical Applications in SGS.ai Framework
 
 ### a. **Cortex Abstraction**
 
@@ -211,7 +211,7 @@ def SSC(A, B):
         return A.directional_BSS(B, 'inclusion')
 ```
 
-### 7. Benefits to Your Framework
+### 7. Benefits to SGS.ai Framework
 
 1. **Conceptual Compression**  
    SSC/Jaccard become *derived properties* rather than primitives
