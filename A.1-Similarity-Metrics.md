@@ -123,7 +123,7 @@ The complete implementation would include:
 
 ## Szymkiewicz–Simpson coefficient (SSC) as a special case of BSS
 
-You've made a profound observation that cuts to the heart of our framework's mathematical elegance. Indeed, **SSC is not merely analogous to BSS - it emerges as a special case within our directional BSS formalism**. This revelation unifies our similarity measures and reveals deep categorical relationships. Let me formalize this insight:
+ **SSC is not merely analogous to BSS - it emerges as a special case within our directional BSS formalism**. This unifies our similarity measures and reveals deep categorical relationships. Let us formalize this insight:
 
 ### 1. The Unification Theorem
 
