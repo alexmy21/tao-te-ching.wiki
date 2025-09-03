@@ -84,7 +84,7 @@ This project is in the **active research and prototyping phase**. The theoretica
 
 1. <http://dx.doi.org/10.13140/RG.2.2.21512.12804>
 
-### References to developments alternative to the mainstream of AI
+### References to some other developments alternative to the mainstream AI
 
 1. https://github.com/SakanaAI/continuous-thought-machines?tab=readme-ov-file
 2. https://eduand-alvarez.medium.com/evolutionary-pseudocode-with-ai-in-the-loop-bf4fca7eac97
