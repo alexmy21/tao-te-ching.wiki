@@ -35,18 +35,18 @@ We'll implement **asymmetric morphism conditions** using modified BSS (Bell Stat
 
 ### a. Objects
 
-A = (H_A, φ_A, τ_A, ρ_A) where:
+$A = (H_A, φ_A, τ_A, ρ_A)$ where:
 
-- τ_A: Minimum coverage required for incoming morphisms
-- ρ_A: Minimum rejection required for disjointness
+- $τ_A$: Minimum coverage required for incoming morphisms
+- $ρ_A$: Minimum rejection required for disjointness
 
 
 ### b. Morphisms
 
 f: A → B exists iff:
 
-1. Coverage: BSS_τ(A → B) ≥ max(τ_A, τ_B)
-2. Non-rejection: BSS_ρ(A → B) < min(ρ_A, ρ_B)
+1. Coverage: $BSS_τ(A → B) ≥ max(τ_A, τ_B)$
+2. Non-rejection: $BSS_ρ(A → B) < min(ρ_A, ρ_B)$
 
 
 ### c. Composition Law
@@ -60,10 +60,12 @@ f: A → B exists iff:
 
 ### a. **Cortex Abstraction**
 
+```mermaid
 graph TD
     A[HLLSet] -->|BSS_τ ≥ τ| B[Parent Context]
     C[HLLSet] -->|BSS_ρ ≥ ρ| D[Isolated Cluster]
     B -->|Recursive| E[Higher Cortex]
+```
 
 ### b. **Quantum Analogy**
 
