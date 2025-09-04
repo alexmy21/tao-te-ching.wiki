@@ -321,7 +321,7 @@ z_{i,k} \leq x_i, \quad z_{i,k} \leq x_k, \quad z_{i,k} \geq x_i + x_k - 1
 
 ### Step 3: Derive τ and ρ for the New HLLSet
 
-After solving CP, let $C^{*}$ be the selected cover, and let $U$ be the union of sets in $C^{*}$ (bitwise OR).
+After solving CP, let $C^{\text{*}}$ be the selected cover, and let $U$ be the union of sets in $C^{\text{*}}$ (bitwise OR).
 
 - **Set $τ_A$**: Based on coverage quality, set $\tau_A = \text{BSS}_\tau(U \to A) - \epsilon$ (e.g., $\epsilon = 0.05$). This ensures that future candidates for $A$'s context must have similar or higher similarity.
 - **Set $ρ_A$**: Based on exclusion, set $\rho_A = \text{BSS}_\rho(U \to A) + \epsilon$. This ensures that future candidates have low exclusion.
