@@ -48,9 +48,9 @@ Explore the framework through the following pages:
 
 ### **3. Mathematical Deep Dives**
 
-* **[[[Bell State Similarity (BSS)](https://github.com/alexmy21/SGS.qi/wiki/1.-HLLSet-Category)]]:** A quantum-inspired metric for HLLSet entanglement.
-* **Szymkiewicz–Simpson Coefficient:** An asymmetric alternative to Jaccard for directional relationships.
-* **[[[The Universal HLLSet (⊤)](https://github.com/alexmy21/SGS.qi/wiki/2.-Universality-in-HLLSets)]]:** Examining the concept of a "universal set" within the HLL framework and its quantum interpretation.
+* **[[[Similarity Metrics](https://github.com/alexmy21/SGS.qi/wiki/A.1-Similarity-Metrics)]]:** A quantum-inspired measurement theory for HLLSets.
+* **[[[Enhanced HLLSet Category](https://github.com/alexmy21/SGS.qi/wiki/A.2-Enhance-HLLSets)]]:** The latest update to HLLSet Category.
+* **[[[FPGA Prototyping](https://github.com/alexmy21/SGS.qi/wiki/A.3-FPGA-Prototyping)]]:** Examples of programmatic implementation of SGS.ai on FPGA hardware.
 
 ### **4. Applications & Future Work**
 
