@@ -255,7 +255,12 @@ The unification reflects quantum complementarity:
 To reduce the number of candidates for CP, traverse the tree to find HLLSets similar to $A$:
 
 - **Similarity Measure**: Use $\text{BSS}_\tau(S_i \to A)$ to assess similarity.
-- **Thresholds**: Retrieve sets where $\text{BSS}_\tau(S_i \to A) \geq \tau_{\text{candidate}}$ (e.g., $\tau_{\text{candidate}} = 0.5$) and $\text{BSS}_\rho(S_i \to A) < \rho_{\text{candidate}}$ (e.g., $\rho_{\text{candidate}} = 0.3$).
+- **Thresholds**: Retrieve sets where 
+
+$\text{BSS}_\tau(S_i \to A) \geq \tau_{\text{candidate}}$ (e.g., $\tau_{\text{candidate}} = 0.5$) and 
+
+$\text{BSS}_{\rho(S_i \to A)} < \rho_{\text{candidate}}$ (e.g., $\rho_{\text{candidate}} = 0.3$).
+
 - **Tree Traversal**: If the tree is a BK-tree or VP-tree keyed by Hamming distance or Jaccard similarity, adapt it for directional BSS. Alternatively, use a depth-first search with pruning based on similarity thresholds.
 - **Output**: A list of candidate sets $C$ with size $N$ (typically small, e.g., 10-20 sets after prefiltering).
 
