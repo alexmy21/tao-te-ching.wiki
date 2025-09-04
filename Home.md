@@ -48,9 +48,9 @@ Explore the framework through the following pages:
 
 ### **3. Mathematical Deep Dives**
 
-* **[[[Similarity Metrics](https://github.com/alexmy21/SGS.qi/wiki/A.1-Similarity-Metrics)]]:** A quantum-inspired measurement theory for HLLSets.
-* **[[[Enhanced HLLSet Category](https://github.com/alexmy21/SGS.qi/wiki/A.2-Enhance-HLLSets)]]:** The latest update to HLLSet Category.
-* **[[[FPGA Prototyping](https://github.com/alexmy21/SGS.qi/wiki/A.3-FPGA-Prototyping)]]:** Examples of programmatic implementation of SGS.ai on FPGA hardware.
+* **[[[Similarity Metrics](https://github.com/alexmy21/tao-te-ching/wiki/A.1-Similarity-Metrics)]]:** A quantum-inspired measurement theory for HLLSets.
+* **[[[Enhanced HLLSet Category](https://github.com/alexmy21/tao-te-ching/wiki/A.2-Enhance-HLLSets)]]:** The latest update to HLLSet Category.
+* **[[[FPGA Prototyping](https://github.com/alexmy21/tao-te-ching/wiki/A.3-FPGA-Prototyping)]]:** Examples of programmatic implementation of SGS.ai on FPGA hardware.
 
 ### **4. Applications & Future Work**
 
