@@ -70,7 +70,7 @@ This project is in the **active research and prototyping phase**. The theoretica
 
 ## **Authors & References**
 
-* **Lead Researcher:** Alex Mylnikov, Alex Ledvin Lisa Park Inc.
+* **Lead Researchers:** Alex Mylnikov, Alex Ledvin Lisa Park Inc.
 * **AI Research Partner:** DeepSeek AI
 * This project builds upon the work of Flajolet (HyperLogLog) and von Neumann (Self-Reproducing Automata), integrating them into a novel synthesis for AI.
 
