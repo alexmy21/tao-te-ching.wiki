@@ -254,10 +254,10 @@ The unification reflects quantum complementarity:
 
 To reduce the number of candidates for CP, traverse the tree to find HLLSets similar to $A$:
 
-- **Similarity Measure**: Use $\text{BSS}_\tau(S_i \to A)$ to assess similarity.
+- **Similarity Measure**: Use $\text{BSS}_{\tau(S_i \to A)}$ to assess similarity.
 - **Thresholds**: Retrieve sets where 
 
-$\text{BSS}_\tau(S_i \to A) \geq \tau_{\text{candidate}}$ (e.g., $\tau_{\text{candidate}} = 0.5$) and 
+$\text{BSS}_{\tau(S_i \to A)} \geq \tau_{\text{candidate}}$ (e.g., $\tau_{\text{candidate}} = 0.5$) and 
 
 $\text{BSS}_{\rho(S_i \to A)} < \rho_{\text{candidate}}$ (e.g., $\rho_{\text{candidate}} = 0.3$).
 
