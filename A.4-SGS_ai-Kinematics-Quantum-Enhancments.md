@@ -181,6 +181,19 @@ def optimize_via_tensor_contraction(mps, objective_function):
 
 ```mermaid
 graph TB
+
+    subgraph "Hybrid Optimization"
+        H[Variational Quantum Circuit] --> I[Parameter Optimization]
+        I --> J[Classical Neural Network]
+        J --> H
+    end
+```
+
+---
+
+```mermaid
+graph TB
+    
     subgraph "Classical Domain"
         A[HLLSet Collection] --> B[Feature Extraction]
         B --> C[Parameter Discretization]
@@ -191,12 +204,6 @@ graph TB
         D --> E[Quantum Annealer]
         E --> F[Optimal Parameters]
         F --> G[Validation]
-    end
-    
-    subgraph "Hybrid Optimization"
-        H[Variational Quantum Circuit] --> I[Parameter Optimization]
-        I --> J[Classical Neural Network]
-        J --> H
     end
     
     G --> K[Updated HLLSet Config]
