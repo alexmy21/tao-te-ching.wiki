@@ -70,7 +70,7 @@ For more details see sections 7 and 8 in <https://github.com/alexmy21/tao-te-chi
 
 * **For Engineers & Hardware Developers:** Start with the **SGS.ai on Chip - Technical Proposal** and then explore **FPGA Cortex Category (FCort)**.
 
-* **For the Curious Generalist:** Read **7. SGS Kinematics** for a high-level overview, then explore **F9. SGS Kinematics_LayMan**.
+* **For the Curious Generalist:** Read **F9. SGS Kinematics_LayMan** for a high-level overview, then explore **7. SGS Kinematics**.
 
 ## **Project Status**
 
