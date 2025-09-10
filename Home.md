@@ -54,9 +54,9 @@ Explore the framework through the following pages:
 
 ### **4. The Emergence of Language & Multi-Agent Systems**
 
-* **[[From Signs to Language](https://github.com/alexmy21/tao-te-ching/wiki/E.1-From-Signs-to-Language)]:** How the Cortex generates signs and how they become shared through environmental grounding.
-* **[[Kinematic Translation](https://github.com/alexmy21/tao-te-ching/wiki/E.2-Kinematic-Translation)]:** The process of translation as `L(A) -> Env -> L(B)`, a core capability for human-AI and AI-AI interaction.
-* **[[Multi-Agent Communication](https://github.com/alexmy21/tao-te-ching/wiki/E.3-Multi-Agent-Communication)]:** Formal category-theoretic model of how communication functors emerge between agents.
+* **[[From Signs to Language](https://github.com/alexmy21/tao-te-ching/wiki/7.-SGS-Kinematics)]:** How the Cortex generates signs and how they become shared through environmental grounding.
+* **[[Kinematic Translation](https://github.com/alexmy21/tao-te-ching/wiki/7.-SGS-Kinematics)]:** The process of translation as `L(A) -> Env -> L(B)`, a core capability for human-AI and AI-AI interaction.
+* **[[Multi-Agent Communication](https://github.com/alexmy21/tao-te-ching/wiki/7.-SGS-Kinematics)]:** Formal category-theoretic model of how communication functors emerge between agents.
 
 ### **5. Applications & Future Work**
 
@@ -80,7 +80,7 @@ This project is in the **active research and prototyping phase**. The theoretica
 
 * **Lead Researchers:** Alex Mylnikov, Alex Ledvin Lisa Park Inc.
 * **AI Research Partner:** DeepSeek AI
-*   This project builds upon the work of Flajolet (HyperLogLog) and von Neumann (Self-Reproducing Automata), integrating them into a novel synthesis for AI.
+* This project builds upon the work of Flajolet (HyperLogLog) and von Neumann (Self-Reproducing Automata), integrating them into a novel synthesis for AI.
 
 ---
 
