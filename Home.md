@@ -54,9 +54,9 @@ Explore the framework through the following pages:
 
 ### **4. The Emergence of Language & Multi-Agent Systems**
 
-* **[[From Signs to Language](https://github.com/alexmy21/tao-te-ching/wiki/7.-SGS-Kinematics)]:** How the Cortex generates signs and how they become shared through environmental grounding.
-* **[[Kinematic Translation](https://github.com/alexmy21/tao-te-ching/wiki/7.-SGS-Kinematics)]:** The process of translation as `L(A) -> Env -> L(B)`, a core capability for human-AI and AI-AI interaction.
-* **[[Multi-Agent Communication](https://github.com/alexmy21/tao-te-ching/wiki/7.-SGS-Kinematics)]:** Formal category-theoretic model of how communication functors emerge between agents.
+In the SGS.ai framework, language is not a separate abstract layer but arises dynamically from the interaction of agents with a shared environment that includes the materialized signs they produce.
+
+For more details see sections 7 and 8 in <https://github.com/alexmy21/tao-te-ching/wiki/7.-SGS-Kinematics>. 
 
 ### **5. Applications & Future Work**
 
