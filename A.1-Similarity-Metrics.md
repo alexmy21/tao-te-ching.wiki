@@ -660,11 +660,11 @@ class ActuatorOptimizer:
 For any HLLSet transformation H(t) → H(t+1), the net change in contextual coverage is bounded by:
 
 ```math
-|C(H(t+1)) \ C(H(t))| ≤ |N| + ε; 
+\text{} |C(H(t+1)) \ C(H(t))| ≤ |N| + ε; 
 ```
 
 ```math
-|C(H(t)) \ C(H(t+1))| ≤ |D| + ε
+\text{} |C(H(t)) \ C(H(t+1))| ≤ |D| + ε
 ```
 
 Where ε represents the approximation error in contextual coverage.
@@ -674,11 +674,11 @@ Where ε represents the approximation error in contextual coverage.
 The effect of actuator parameters on state transitions follows:
 
 ```math
-∂|N|/∂a_i = ∑_j p_{ij} · w_{ij} · φ_{ij};
+\text{} ∂|N|/∂a_i = ∑_j p_{ij} · w_{ij} · φ_{ij};
 ```
 
 ```math
-∂|D|/∂a_i = ∑_j (1 - p_{ij}) · v_{ij} · ψ_{ij}
+\text{} ∂|D|/∂a_i = ∑_j (1 - p_{ij}) · v_{ij} · ψ_{ij}
 ```
 
 Where $φ_{ij}$ and $ψ_{ij}$ represent MLP-specific response functions.
