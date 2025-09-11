@@ -488,8 +488,8 @@ Let's define the kinematic equations for SGS.ai transformation by extending the 
 For consecutive states of an HLLSet H at times t and t+1:
 
 ```math
-H(t) = R ∪ D    (R: retained, D: deleted) \\
-H(t+1) = R ∪ N   (R: retained, N: new)
+H(t) = R ∪ D    \text{ (R: retained, D: deleted)} \\
+H(t+1) = R ∪ N   \text{ (R: retained, N: new)}
 ```
 
 The cardinality dynamics follow:
@@ -661,6 +661,7 @@ For any HLLSet transformation H(t) → H(t+1), the net change in contextual cove
 
 ```math
 |C(H(t+1)) \ C(H(t))| ≤ |N| + ε \\
+
 |C(H(t)) \ C(H(t+1))| ≤ |D| + ε
 ```
 
@@ -672,6 +673,7 @@ The effect of actuator parameters on state transitions follows:
 
 ```math
 ∂|N|/∂a_i = ∑_j p_{ij} · w_{ij} · φ_{ij}\\
+
 ∂|D|/∂a_i = ∑_j (1 - p_{ij}) · v_{ij} · ψ_{ij}
 ```
 
