@@ -660,8 +660,10 @@ class ActuatorOptimizer:
 For any HLLSet transformation H(t) → H(t+1), the net change in contextual coverage is bounded by:
 
 ```math
-|C(H(t+1)) \ C(H(t))| ≤ |N| + ε \\
+|C(H(t+1)) \ C(H(t))| ≤ |N| + ε; 
+```
 
+```math
 |C(H(t)) \ C(H(t+1))| ≤ |D| + ε
 ```
 
@@ -672,8 +674,10 @@ Where ε represents the approximation error in contextual coverage.
 The effect of actuator parameters on state transitions follows:
 
 ```math
-∂|N|/∂a_i = ∑_j p_{ij} · w_{ij} · φ_{ij}\\
+∂|N|/∂a_i = ∑_j p_{ij} · w_{ij} · φ_{ij};
+```
 
+```math
 ∂|D|/∂a_i = ∑_j (1 - p_{ij}) · v_{ij} · ψ_{ij}
 ```
 
@@ -718,7 +722,7 @@ We define scales based on:
 - **Temporal Resolution**: HLLSets can be aggregated over time windows (e.g., short-term vs. long-term trends), forming a temporal multi-scale structure.
 - **Contextual Aggregation**: Through the cortex abstraction, HLLSets can be grouped into contexts at different levels of granularity (e.g., fine-grained vs. coarse-grained contexts).
 
-Formally, let \( H_{\theta} \) denote an HLLSet generated with hashing parameters \( \theta \). For a fixed dataset, the collection \( \{ H_{\theta} \} \) for different \( \theta \) forms a multi-scale representation.
+Formally, let $H_{\theta}$ denote an HLLSet generated with hashing parameters $\theta$. For a fixed dataset, the collection $\{ H_{\theta} \}$ for different $\theta$ forms a multi-scale representation.
 
 ### 4. Dynamics Across Scales
 
@@ -727,24 +731,28 @@ The dynamics involve how changes in the underlying data propagate across scales:
 - **Scale Interaction**: Changes at one scale (e.g., addition of elements) affect all scales simultaneously, but the impact may vary. For example, a small change in data might cause significant bit changes in one hashing method but not in another.
 - **Invariant Preservation**: The goal is to ensure that dynamical processes (e.g., state transitions) preserve structural invariants across scales. This means that if two HLLSets are entangled at one scale, they should remain entangled at other scales, relative to their context.
 
-To model this, we extend the stochastic kinematic equations to multiple scales. For each scale \( \theta \), we have:
-\[
+To model this, we extend the stochastic kinematic equations to multiple scales. For each scale $\theta$, we have:
+
+```math
 H_{\theta}(t+1) = (H_{\theta}(t) \ominus D_{\theta}) \oplus N_{\theta}
-\]
-where \( D_{\theta} \) and \( N_{\theta} \) are scale-specific deletions and additions. The challenge is to relate these across scales via invariants.
+```
+
+where $D_{\theta}$ and $N_{\theta}$ are scale-specific deletions and additions. The challenge is to relate these across scales via invariants.
 
 ### 5. Entanglement-Preserving Transformations
 
-To maintain invariance across scales, we define **entanglement-preserving maps** between scales. For two scales \( \theta \) and \( \theta' \), we require that:
-\[
+To maintain invariance across scales, we define **entanglement-preserving maps** between scales. For two scales $\theta$ and $\theta'$, we require that:
+
+```math
 \text{BSS}(H_{\theta}(t), H_{\theta}(t')) \approx \text{BSS}(H_{\theta'}(t), H_{\theta'}(t'))
-\]
-for any time points \( t \) and \( t' \). This ensures that similarity relationships are consistent across scales.
+```
+
+for any time points $t$ and $t'$. This ensures that similarity relationships are consistent across scales.
 
 In practice, this is achieved by:
 
 - **Multi-Scale Sheaves**: Define a sheaf over the category of scales, where sections represent consistent contextual entanglements across scales. The gluing condition ensures that local data agree on relationships.
-- **Cross-Scale Inference**: Use machine learning to learn mappings between scales. For example, train a model to predict \( H_{\theta'} \) from \( H_{\theta} \) based on historical data, preserving BSS.
+- **Cross-Scale Inference**: Use machine learning to learn mappings between scales. For example, train a model to predict $H_{\theta'}$ from $H_{\theta}$ based on historical data, preserving BSS.
 
 ### 6. Applications
 
