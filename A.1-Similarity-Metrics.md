@@ -487,14 +487,14 @@ Let's define the kinematic equations for SGS.ai transformation by extending the 
 
 For consecutive states of an HLLSet H at times t and t+1:
 
-```
-H(t) = R ∪ D    (R: retained, D: deleted)
+```math
+H(t) = R ∪ D    (R: retained, D: deleted) \\
 H(t+1) = R ∪ N   (R: retained, N: new)
 ```
 
 The cardinality dynamics follow:
 
-```
+```math
 |H(t+1)| = |H(t)| - |D| + |N|
 ```
 
@@ -502,7 +502,7 @@ The cardinality dynamics follow:
 
 Using historical time series data, we can model:
 
-```
+```math
 |H(t+1)| = f(|H(t)|, |H(t-1)|, ..., |D(t)|, |N(t)|, θ)
 ```
 
@@ -514,9 +514,9 @@ Where θ represents parameters of the prediction model (e.g., ARIMA, LSTM, or cu
 
 For each component, we define contextual HLLSets:
 
-```
-C(D) = Contextual cover of deleted elements
-C(R) = Contextual cover of retained elements  
+```math
+C(D) = Contextual cover of deleted elements \\
+C(R) = Contextual cover of retained elements \\ 
 C(N) = Contextual cover of new elements
 ```
 
@@ -526,15 +526,15 @@ We can formulate the state projection as an optimization problem:
 
 Minimize:
 
-```
+```math
 J = α·|C(R) ∪ C(N) ⊖ H(t+1)| + β·|C(D) ∪ C(R) ⊖ H(t)| + γ·(|Ĥ(t+1)| - |H(t+1)|)²
 ```
 
 Subject to:
 
-```
-C(R) ⊆ C(H(t)) ∩ C(H(t+1))
-C(D) ⊆ C(H(t)) \ C(H(t+1))
+```math
+C(R) ⊆ C(H(t)) ∩ C(H(t+1)) \\
+C(D) ⊆ C(H(t)) \ C(H(t+1)) \\
 C(N) ⊆ C(H(t+1)) \ C(H(t))
 ```
 
@@ -546,14 +546,14 @@ Where ⊖ denotes symmetric difference, and Ĥ(t+1) is the projected cardinality
 
 Define the relationship between actuators A and MLPs M as a stochastic matrix:
 
-```
-P = [p_{ij}], where p_{ij} = P(MLP M_j is activated by actuator A_i)
+```math
+P = [p_{ij}], \text{ where } p_{ij} = P \text{ (MLP } M_j \text{ is activated by actuator} A_i \text{)}
 ```
 
 With constraints:
 
-```
-∑_j p_{ij} = 1 for each i (each actuator fully distributes its effect)
+```math
+∑_j p_{ij} = 1 \text{ for each } i \text{ (each actuator fully distributes its effect)} \\
 p_{ij} ≥ 0 for all i,j
 ```
 
@@ -562,21 +562,23 @@ p_{ij} ≥ 0 for all i,j
 For desired state transition H(t) → H*(t+1), we solve:
 
 Minimize:
-```
+
+```math
 E = δ·|C(R) ∪ C(N) ⊖ H*(t+1)| + λ·∑_i ∑_j (p_{ij} - p̂_{ij})²
 ```
 
 Subject to:
-```
-|N| = g(∑_i ∑_j a_i · p_{ij} · w_{ij})
+
+```math
+|N| = g(∑_i ∑_j a_i · p_{ij} · w_{ij}) \\
 |D| = h(∑_i ∑_j a_i · (1 - p_{ij}) · v_{ij})
 ```
 
 Where:
 
-- a_i are actuator parameters to be optimized
-- w_{ij}, v_{ij} are weight matrices representing MLP sensitivities
-- p̂_{ij} are prior estimates of actuator-MLP relationships
+- $a_i$ are actuator parameters to be optimized
+- $w_{ij}$, v_{ij} are weight matrices representing MLP sensitivities
+- $p̂_{ij}$ are prior estimates of actuator-MLP relationships
 
 ### 4. Integrated Kinematic Equations
 
@@ -584,20 +586,20 @@ The complete kinematic equations for SGS.ai transformation:
 
 #### State Update Equation:
 
-```
+```math
 H(t+1) = [H(t) \ D] ∪ N
 ```
 
 #### Component Generation Equations:
 
-```
-D = f_D(H(t), A(t), Θ_D)
+```math
+D = f_D(H(t), A(t), Θ_D) \\
 N = f_N(H(t), A(t), Θ_N)
 ```
 
 #### Actuator Control Equation:
 
-```
+```math
 A(t) = argmin_a [E(H(t), H*(t+1), a) + R(a)]
 ```
 
@@ -657,8 +659,8 @@ class ActuatorOptimizer:
 
 For any HLLSet transformation H(t) → H(t+1), the net change in contextual coverage is bounded by:
 
-```
-|C(H(t+1)) \ C(H(t))| ≤ |N| + ε
+```math
+|C(H(t+1)) \ C(H(t))| ≤ |N| + ε \\
 |C(H(t)) \ C(H(t+1))| ≤ |D| + ε
 ```
 
@@ -668,12 +670,12 @@ Where ε represents the approximation error in contextual coverage.
 
 The effect of actuator parameters on state transitions follows:
 
-```
-∂|N|/∂a_i = ∑_j p_{ij} · w_{ij} · φ_{ij}
+```math
+∂|N|/∂a_i = ∑_j p_{ij} · w_{ij} · φ_{ij}\\
 ∂|D|/∂a_i = ∑_j (1 - p_{ij}) · v_{ij} · ψ_{ij}
 ```
 
-Where φ_{ij} and ψ_{ij} represent MLP-specific response functions.
+Where $φ_{ij}$ and $ψ_{ij}$ represent MLP-specific response functions.
 
 ### 7. Applications and Implications
 
@@ -1108,13 +1110,15 @@ We are proposing to use the unified HLLSet's {D, R, N} transformation as a balan
 1. **Unified HLLSet as a Global Constraint**: The union of all MLP HLLSets forms a unified HLLSet that represents the entire system state. Its cardinality change ({D, R, N}) provides a global projection that can serve as a boundary condition for the individual MLPs. This is similar to how in control theory, a global objective constrains local controllers.
 
 2. **Linear Model for Cardinality Balancing**: The equation you proposed:
-   $$
-   \text{card}(H_{\text{total}}) = a_1 \cdot \text{card}(H_{\text{mlp}_1}) + a_2 \cdot \text{card}(H_{\text{mlp}_2}) + \dots + a_N \cdot \text{card}(H_{\text{mlp}_N}) + \epsilon
-   $$
-   is essentially a linear regression model where the coefficients \(a_i\) represent the contribution of each MLP to the total cardinality. This can be interpreted as a "weight" or "influence" factor for each MLP. The error term \(\epsilon\) captures any unexplained variance, which could be due to noise, interactions, or missing factors.
 
-3. **Actuator Optimization**: The coefficients \(a_i\) can be used to guide actuator selection and parameter tuning. For example:
-   - If \(a_i\) is large, changes in MLP\(_i\) have a significant impact on the total state. Actuators affecting MLP\(_i\) should be prioritized or tuned more aggressively.
+```math
+\text{card}(H_{\text{total}}) = a_1 \cdot \text{card}(H_{\text{mlp}_1}) + a_2 \cdot \text{card}(H_{\text{mlp}_2}) + \dots + a_N \cdot \text{card}(H_{\text{mlp}_N}) + \epsilon
+```
+
+is essentially a linear regression model where the coefficients $a_i$ represent the contribution of each MLP to the total cardinality. This can be interpreted as a "weight" or "influence" factor for each MLP. The error term $\epsilon$ captures any unexplained variance, which could be due to noise, interactions, or missing factors.
+
+3. **Actuator Optimization**: The coefficients $a_i$ can be used to guide actuator selection and parameter tuning. For example:
+   - If \(a_i\) is large, changes in $\text{MLP}_i$ have a significant impact on the total state. Actuators affecting $\text{MLP}_i$ should be prioritized or tuned more aggressively.
    - This can be formalized as an optimization problem where actuator parameters are chosen to minimize the discrepancy between the predicted total (from the linear model) and the actual total, or to drive the system toward a desired state.
 
 4. **General (N+1)th MLP**: Treating the unified HLLSet as an additional MLP that takes the sensor MLP HLLSets as inputs adds a valuable constraint to the kinematic model. This MLP would be responsible for learning the mapping from individual states to the global state, effectively acting as a "meta-MLP" that encapsulates the system dynamics. This fits well with the stochastic kinematics framework, where we already model state transitions probabilistically.
@@ -1123,29 +1127,32 @@ We are proposing to use the unified HLLSet's {D, R, N} transformation as a balan
 
 In the stochastic kinematics model, we already have:
 
-- **State transitions** for each MLP: \(H_{\text{mlp}_i}(t+1) = (H_{\text{mlp}_i}(t) \ominus D_i) \oplus N_i\)
-- **Global state transition**: \(H_{\text{total}}(t+1) = (H_{\text{total}}(t) \ominus D_{\text{total}}) \oplus N_{\text{total}})\)
+- **State transitions** for each MLP: $\text{H}_{\text{mlp}_i}(t+1) = (H_{\text{mlp}_i}(t) \ominus D_i) \oplus N_i$
+- **Global state transition**: $\text{H}_{\text{total}}(t+1) = (H_{\text{total}}(t) \ominus D_{\text{total}}) \oplus N_{\text{total}})$
 
 Your proposal adds a coupling between these transitions via the linear model. Specifically:
 
 - The global cardinality constraint becomes a soft constraint in the optimization of actuator parameters.
-- The coefficients \(a_i\) can be estimated online using techniques like recursive least squares or Bayesian regression, allowing adaptation to changing conditions.
-- The error term \(\epsilon\) can be modeled stochastically (e.g., as a Gaussian random variable), which integrates naturally with the probabilistic framework.
+- The coefficients $a_i$ can be estimated online using techniques like recursive least squares or Bayesian regression, allowing adaptation to changing conditions.
+- The error term $\epsilon$ can be modeled stochastically (e.g., as a Gaussian random variable), which integrates naturally with the probabilistic framework.
 
 ### Practical Implementation Steps
 
-1. **Estimate Coefficients \(a_i\)**:
+1. **Estimate Coefficients $a_i$**:
    - Collect historical data on cardinalities of individual MLP HLLSets and the unified HLLSet.
-   - Use linear regression to estimate \(a_i\). Since the system is dynamic, consider time-varying coefficients or adaptive filters.
+   - Use linear regression to estimate $a_i$. Since the system is dynamic, consider time-varying coefficients or adaptive filters.
    - Alternatively, use a Bayesian approach to incorporate prior knowledge and update beliefs as new data arrives.
 
 2. **Incorporate into Actuator Control**:
    - Define an objective function for actuator optimization that includes the linear constraint. For example:
-     $$
-     \min_{\theta} \left[ \text{card}(H_{\text{total}}) - \sum_{i=1}^N a_i \cdot \text{card}(H_{\text{mlp}_i}) \right]^2 + \text{regularization}
-     $$
-     where \(\theta\) represents actuator parameters.
-   - Use stochastic optimization methods (e.g., stochastic gradient descent) to handle uncertainty.
+
+```math
+\min_{\theta} \left[ \text{card}(H_{\text{total}}) - \sum_{i=1}^N a_i \cdot \text{card}(H_{\text{mlp}_i}) \right]^2 + \text{regularization}
+```
+
+where $\theta$ represents actuator parameters.
+
+- Use stochastic optimization methods (e.g., stochastic gradient descent) to handle uncertainty.
 
 3. **Implement the (N+1)th MLP**:
    - This MLP would take the cardinalities (or full HLLSets) of the sensor MLPs as input and output a prediction of the total cardinality.
@@ -1153,7 +1160,7 @@ Your proposal adds a coupling between these transitions via the linear model. Sp
    - The output of this MLP can be used as a target for balancing or as a feature in the actuator optimization.
 
 4. **Erlang-Based Orchestration**:
-   - In the hybrid architecture, Erlang can manage the estimation of \(a_i\) and the optimization of actuators. For example:
+   - In the hybrid architecture, Erlang can manage the estimation of $a_i$ and the optimization of actuators. For example:
      - Erlang processes could collect cardinality data from Julia/Python workers.
      - A dedicated Erlang process could run the regression and update coefficients periodically.
      - Actuator commands could be dispatched based on the optimized parameters.
