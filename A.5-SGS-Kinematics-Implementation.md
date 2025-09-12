@@ -39,7 +39,7 @@ For each component, we define contextual HLLSets:
 
 - C(D) = Contextual cover of deleted elements 
 - C(R) = Contextual cover of retained elements  
-- C- (N) = Contextual cover of new elements
+- C(N) = Contextual cover of new elements
 
 
 #### Constrained Optimization Problem
