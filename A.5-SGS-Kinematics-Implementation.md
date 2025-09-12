@@ -211,8 +211,7 @@ This kinematic framework provides a mathematical foundation for understanding an
 
 We are proposing to use the unified HLLSet's {D, R, N} transformation as a balancing mechanism for the individual MLP HLLSets as an extension of the stochastic kinematics framework. It aligns perfectly with the goal of achieving global stability through local control, and it introduces a elegant way to model the system's overall state while optimizing actuator parameters. Let's break this down and explore how it can be integrated into SGS.ai.
 
-### Key Insights from Your Proposal
-
+### General Overview
 1. **Unified HLLSet as a Global Constraint**: The union of all MLP HLLSets forms a unified HLLSet that represents the entire system state. Its cardinality change ({D, R, N}) provides a global projection that can serve as a boundary condition for the individual MLPs. This is similar to how in control theory, a global objective constrains local controllers.
 
 2. **Linear Model for Cardinality Balancing**: The equation you proposed:
