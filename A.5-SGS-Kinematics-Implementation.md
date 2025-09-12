@@ -37,11 +37,10 @@ Where θ represents parameters of the prediction model (e.g., ARIMA, LSTM, or cu
 
 For each component, we define contextual HLLSets:
 
-```math
-C(D) = Contextual cover of deleted elements \\
-C(R) = Contextual cover of retained elements \\ 
-C(N) = Contextual cover of new elements
-```
+- C(D) = Contextual cover of deleted elements 
+- C(R) = Contextual cover of retained elements  
+- C- (N) = Contextual cover of new elements
+
 
 #### Constrained Optimization Problem
 
@@ -55,11 +54,9 @@ J = α·|C(R) ∪ C(N) ⊖ H(t+1)| + β·|C(D) ∪ C(R) ⊖ H(t)| + γ·(|Ĥ(t+1
 
 Subject to:
 
-```math
-C(R) ⊆ C(H(t)) ∩ C(H(t+1)) \\
-C(D) ⊆ C(H(t)) \ C(H(t+1)) \\
-C(N) ⊆ C(H(t+1)) \ C(H(t))
-```
+- $C(R) ⊆ C(H(t)) ∩ C(H(t+1))$ 
+- $C(D) ⊆ C(H(t)) \ C(H(t+1))$ 
+- $C(N) ⊆ C(H(t+1)) \ C(H(t))$
 
 Where ⊖ denotes symmetric difference, and Ĥ(t+1) is the projected cardinality.
 
@@ -92,10 +89,8 @@ E = δ·|C(R) ∪ C(N) ⊖ H*(t+1)| + λ·∑_i ∑_j (p_{ij} - p̂_{ij})²
 
 Subject to:
 
-```math
-|N| = g(∑_i ∑_j a_i · p_{ij} · w_{ij}) \\
-|D| = h(∑_i ∑_j a_i · (1 - p_{ij}) · v_{ij})
-```
+- $|N| = g(∑_i ∑_j a_i · p_{ij} · w_{ij})$
+- $|D| = h(∑_i ∑_j a_i · (1 - p_{ij}) · v_{ij})$
 
 Where:
 
@@ -115,10 +110,8 @@ H(t+1) = [H(t) \ D] ∪ N
 
 #### Component Generation Equations:
 
-```math
-D = f_D(H(t), A(t), Θ_D) \\
-N = f_N(H(t), A(t), Θ_N)
-```
+- $D = f_D(H(t), A(t), Θ_D)$
+- $N = f_N(H(t), A(t), Θ_N)$
 
 #### Actuator Control Equation:
 
@@ -182,9 +175,8 @@ class ActuatorOptimizer:
 
 For any HLLSet transformation H(t) → H(t+1), the net change in contextual coverage is bounded by:
 
-$|C(H(t+1)) \ C(H(t))| ≤ |N| + ε;$ 
-
-$|C(H(t)) \ C(H(t+1))| ≤ |D| + ε$
+- $|C(H(t+1)) \ C(H(t))| ≤ |N| + ε;$
+- $|C(H(t)) \ C(H(t+1))| ≤ |D| + ε$
 
 Where ε represents the approximation error in contextual coverage.
 
@@ -192,9 +184,8 @@ Where ε represents the approximation error in contextual coverage.
 
 The effect of actuator parameters on state transitions follows:
 
-$∂|N|/∂a_i = ∑_j p_{ij} · w_{ij} · φ_{ij};$
-
-$∂|D|/∂a_i = ∑_j (1 - p_{ij}) · v_{ij} · ψ_{ij}$
+- $∂|N|/∂a_i = ∑_j p_{ij} · w_{ij} · φ_{ij};$
+- $∂|D|/∂a_i = ∑_j (1 - p_{ij}) · v_{ij} · ψ_{ij}$
 
 Where $φ_{ij}$ and $ψ_{ij}$ represent MLP-specific response functions.
 
