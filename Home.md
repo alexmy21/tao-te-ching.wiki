@@ -44,15 +44,8 @@ Explore the framework through the following pages:
 
 * **[[SGS.ai on Chip - Technical Proposal](https://github.com/alexmy21/SGS.qi/wiki/6.-Technical-Proposal)]:** The original proposal detailing the static-dynamic brain structure, perceptrons, and quantum-inspired properties.
 * **[[FPGA Cortex Category (FCort)](https://github.com/alexmy21/SGS.qi/wiki/4.-Cortex-as-a-Recursive-Abstraction-of-HLLSets)]:** Implementing the abstract Cortex model in hardware with Merkle trees for verification.
-* **Verilog Implementation Notes (TBD):** Code snippets and modules for key components (HLL cells, network fabric).
 
-### **3. Mathematical Deep Dives**
-
-* **[[Similarity Metrics](https://github.com/alexmy21/tao-te-ching/wiki/A.1-Similarity-Metrics)]:** A quantum-inspired measurement theory for HLLSets.
-* **[[Enhanced HLLSet Category](https://github.com/alexmy21/tao-te-ching/wiki/A.2-Enhanced-HLLSets)]:** The latest update to HLLSet Category.
-* **[[FPGA Prototyping](https://github.com/alexmy21/tao-te-ching/wiki/A.3-FPGA-Prototyping)]:** Examples of programmatic implementation of SGS.ai on FPGA hardware.
-
-### **4. The Emergence of Language & Multi-Agent Systems**
+### **3. The Emergence of Language & Multi-Agent Systems**
 
 In the SGS.ai framework, language is not a separate abstract layer but arises dynamically from the interaction of agents with a shared environment that includes the materialized signs they produce.
 
@@ -67,8 +60,6 @@ For more details see sections 7 and 8 in <https://github.com/alexmy21/tao-te-chi
 ## **Getting Started**
 
 * **For Theorists & Mathematicians:** Begin with **HLLSet Category** and **Sub-Worlds as Sheaves**.
-
-* **For Engineers & Hardware Developers:** Start with the **SGS.ai on Chip - Technical Proposal** and then explore **FPGA Cortex Category (FCort)**.
 
 * **For the Curious Generalist:** Read **F9. SGS Kinematics_LayMan** for a high-level overview, then explore **7. SGS Kinematics**.
 
